@@ -1,20 +1,33 @@
-require("conform").setup({
-    formatters_by_ft = {
-        lua = { "stylua" },
-        python = { "ruff_format" },
-        javascript = { "prettier" },
-        javascriptreact = { "prettier" },
-        typescript = { "prettier" },
-        typescriptreact = { "prettier" },
-        html = { "prettier" },
-        css = { "prettier" },
-        json = { "prettier" },
-        c = { "clang_format" },
-        cpp = { "clang_format" },
-    },
+local conform = require("conform")
 
-    format_on_save = {
-        timeout_ms = 1000,
-        lsp_format = "fallback",
-    },
+conform.setup({
+	formatters_by_ft = {
+		-- Lua / Roblox Luau
+		lua = { "stylua" },
+		luau = { "stylua" },
+
+		-- JavaScript / TypeScript
+		javascript = { "prettier" },
+		javascriptreact = { "prettier" },
+		typescript = { "prettier" },
+		typescriptreact = { "prettier" },
+
+		-- Web development
+		html = { "prettier" },
+		css = { "prettier" },
+		scss = { "prettier" },
+		json = { "prettier" },
+
+		-- Python
+		python = { "ruff_format" },
+
+		-- C / C++
+		c = { "clang_format" },
+		cpp = { "clang_format" },
+	},
+
+	format_on_save = {
+		timeout_ms = 1000,
+		lsp_format = "fallback",
+	},
 })
