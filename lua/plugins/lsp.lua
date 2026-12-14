@@ -62,7 +62,14 @@ local system = vim.uv.os_uname()
 local is_linux_arm64 = system.sysname == "Linux"
     and (system.machine == "aarch64" or system.machine == "arm64")
 
-local servers = { "lua_ls", "luau_lsp", "pyright", "ts_ls", "html", "cssls" }
+local servers = {
+    "lua_ls",
+    "luau_lsp",
+    "pyright",
+    "ts_ls",
+    "html",
+    "cssls",
+}
 
 if not is_linux_arm64 then
     table.insert(servers, "clangd")
