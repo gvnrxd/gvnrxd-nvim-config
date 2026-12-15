@@ -11,6 +11,7 @@ vim.api.nvim_create_autocmd("FileType", {
         "typescript",
         "typescriptreact",
         "json",
+        "jsonc",
         "html",
         "css",
         "bash",
