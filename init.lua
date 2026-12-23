@@ -8,6 +8,9 @@ require("config.options")
 -- Load keymaps
 require("config.keymaps")
 
+-- Load autocommands
+require("config.autocmds")
+
 -- Load plugins
 require("config.plugins")
 
